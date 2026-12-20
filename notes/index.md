@@ -11,6 +11,7 @@ Base de conhecimento sobre **Inteligência Artificial** do Caramelo Tech, com fo
 - **Agents** - padrões, frameworks e operação de agentes de IA
 - **LangChain** - uso prático do framework: ambiente, modelos, prompts, chains, memória, ferramentas, agentes, RAG
 - **Roadmap** - trilha de estudo em etapas, do funcionamento dos LLMs a agentes em produção, com ideias de projetos por nível
+- **Cursos Gratuitos** - cursos gratuitos com certificado das empresas que fazem as ferramentas de IA
 - **Recursos** - curadoria de cursos, livros, ferramentas e comunidades
 
 Navegue pelas seções na barra lateral. O conteúdo vai do básico ao avançado - se está começando, comece por Fundamentos.

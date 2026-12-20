@@ -6,6 +6,8 @@
 
 ### Cursos Gratuitos
 
+> Sete cursos gratuitos com certificado (Google, Databricks, Anthropic, Kaggle e Hugging Face) estão reunidos em [Cursos Gratuitos de IA com Certificado](/labs/ai/cursos-gratuitos/).
+
 #### Introdutórios
 
 1. **Google AI for Everyone**
