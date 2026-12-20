@@ -2,7 +2,7 @@
 
 ## O que muda em relação ao conceito geral
 
-O conceito de agente e o loop de raciocínio ReAct (pensar, agir, observar, repetir) já estão cobertos em [O que é um agente?](/labs/ai/agents/01-o-que-é/) e [Paradigma ReAct](/labs/ai/agents/02-react/). Aqui o assunto é como isso é implementado no LangChain, e essa implementação tem uma particularidade importante que vale explicar antes de qualquer código: a API de agentes do LangChain mudou de forma significativa.
+O conceito de agente e o loop de raciocínio ReAct (pensar, agir, observar, repetir) já estão cobertos em [O que é um agente?](/labs/ai/agents/01-o-que-e/) e [Paradigma ReAct](/labs/ai/agents/02-react/). Aqui o assunto é como isso é implementado no LangChain, e essa implementação tem uma particularidade importante que vale explicar antes de qualquer código: a API de agentes do LangChain mudou de forma significativa.
 
 ```mermaid
 flowchart TD
@@ -121,4 +121,4 @@ Um agente que executa ferramentas de verdade (gravar em banco, chamar uma API ex
 ## Referências
 
 - [Agents](https://docs.langchain.com/oss/python/langchain/agents) - LangChain, documentação oficial, en
-- [O que é um agente?](/labs/ai/agents/01-o-que-é/) e [Paradigma ReAct](/labs/ai/agents/02-react/) - notas deste repositório, para o conceito por trás da implementação
+- [O que é um agente?](/labs/ai/agents/01-o-que-e/) e [Paradigma ReAct](/labs/ai/agents/02-react/) - notas deste repositório, para o conceito por trás da implementação
