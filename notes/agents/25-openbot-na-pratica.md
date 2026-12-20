@@ -21,7 +21,7 @@ Cada agente ganha uma pasta de trabalho própria, uma conversa contínua, memór
 Vale separar as camadas, porque elas se confundem fácil. Um agente útil é a soma de seis peças, e o OpenBot cuida de quase todas, exceto do modelo:
 
 - **Modelo:** a rede neural que gera texto e decide qual ferramenta chamar (Claude, GPT, Gemini, Grok). É o "cérebro" alugado.
-- **Harness:** o programa que roda o loop do agente em volta do modelo, como o Claude Code e o Codex. Executa comandos, lê arquivos e chama ferramentas. A diferença entre harness e framework aparece em [Framework ou Harness?](/labs/ai/agents/19-framework-ou-harness/).
+- **Harness:** o programa que roda o loop do agente em volta do modelo, como o Claude Code e o Codex. Executa comandos, lê arquivos e chama ferramentas. A diferença entre harness e framework aparece em [Framework ou Harness?](/labs/ai/agents/20-framework-ou-harness/).
 - **Ferramentas via MCP:** o que o agente consegue tocar no mundo. O [MCP](/labs/ai/agents/06-mcp/) padroniza como um servidor expõe ferramentas para qualquer harness.
 - **Memória:** fatos que sobrevivem entre conversas. O agente salva e busca, e uma revisão automática roda depois de algumas trocas.
 - **Skills:** procedimentos salvos e reaproveitáveis, como "fechar o mês" ou "conferir a fatura". O agente pode criar e revisar as próprias.

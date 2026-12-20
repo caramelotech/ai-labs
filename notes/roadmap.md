@@ -77,7 +77,7 @@ No lab: [Model Context Protocol (MCP)](/labs/ai/agents/06-mcp/), [MCP, RAG e Age
 - Deploy: colocar um agente ou uma crew no ar, com variáveis de ambiente, observabilidade e custo sob controle
 - Loop engineering: desenhar agentes que rodam em ciclo por muito mais tempo que uma rodada única, com lógica de parada e verifier
 
-No lab: [Sistemas Multi-Agentes](/labs/ai/agents/11-multi-agents/), [Frameworks de Agentes](/labs/ai/agents/10-frameworks/), [Agentes em Produção](/labs/ai/agents/16-agentes-em-producao/), [Loop Engineering](/labs/ai/agents/20-loop-engineering/)
+No lab: [Sistemas Multi-Agentes](/labs/ai/agents/11-multi-agents/), [Frameworks de Agentes](/labs/ai/agents/10-frameworks/), [Agentes em Produção](/labs/ai/agents/16-agentes-em-producao/), [Loop Engineering](/labs/ai/agents/21-loop-engineering/)
 
 ## ⌨️ 9. IDE com IA para programar mais rápido
 

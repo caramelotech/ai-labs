@@ -138,6 +138,8 @@ Alguns pontos separam uma implementação que funciona bem na prática de uma qu
 - Validação do lado do sistema é obrigatória, nunca confie cegamente no que o modelo decidiu chamar, valide parâmetros e permissões antes de executar qualquer ação real
 - Erros devem virar observação em vez de travar o processo, se uma ferramenta falha, devolva isso como texto para o modelo, assim ele pode tentar de novo ou avisar o usuário
 
+Como desenhar ferramentas que um agente usa bem (nomes, retorno, paginação, mensagens de erro, avaliação) é o tema de [Tool Design](/labs/ai/agents/22-tool-design/).
+
 Esse mecanismo de descrição de ferramenta mais chamada estruturada é a base sobre a qual protocolos como o [MCP](/labs/ai/agents/06-mcp/) foram construídos para padronizar como agentes descobrem e usam ferramentas.
 
 ## Referências

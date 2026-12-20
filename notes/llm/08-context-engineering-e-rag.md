@@ -61,6 +61,8 @@ O trabalho de Context Engineering passa a ser escolher, a cada chamada, o que en
 - **Organização:** deixar instruções e a informação decisiva em posições de destaque (começo ou fim), com estrutura clara (títulos, delimitadores).
 - **Resumo e recuperação sob demanda:** resumir o histórico antigo e buscar detalhes com RAG só quando a pergunta exigir, em vez de carregar tudo o tempo todo.
 
+Em agentes, que acumulam resultados de ferramentas a cada passo, essas decisões viram técnicas próprias (recuperação just-in-time, compactação, notas fora do contexto e subagentes), detalhadas em [Context Engineering em Agentes](/labs/ai/agents/23-context-engineering-em-agentes/).
+
 ## RAG (Retrieval-Augmented Generation)
 
 **RAG** é uma técnica para **injetar contexto dinâmico e atualizado** em um LLM, buscando informação relevante em uma base de dados externa antes de gerar a resposta, em vez de depender só do que o modelo aprendeu durante o treinamento.

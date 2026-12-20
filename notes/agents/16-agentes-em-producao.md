@@ -119,7 +119,7 @@ Os frameworks de agente mais usados já trazem esse mecanismo pronto. No LangGra
 
 Não dá para melhorar o que você não consegue ver. **AgentOps** é o nome que vem sendo usado para o conjunto de práticas de operar agentes em produção, parecido com o que DevOps fez para software comum.
 
-O centro disso é o **trace**: o registro completo de uma execução, passo a passo. Para cada rodada do agente você quer conseguir olhar depois e ver o raciocínio que ele fez, quais ferramentas chamou e com quais argumentos, quanto custou em tokens, quanto demorou e onde falhou. Ferramentas como LangSmith, Langfuse e Arize existem para coletar e visualizar isso.
+O centro disso é o **trace**: o registro completo de uma execução, passo a passo. Para cada rodada do agente você quer conseguir olhar depois e ver o raciocínio que ele fez, quais ferramentas chamou e com quais argumentos, quanto custou em tokens, quanto demorou e onde falhou. Ferramentas como LangSmith, Langfuse e Arize existem para coletar e visualizar isso. Como estruturar esse registro, o padrão OpenTelemetry para GenAI e as métricas que valem acompanhar estão em [Observabilidade e Tracing de Agentes](/labs/ai/agents/24-observabilidade-e-tracing/).
 
 Além do trace, duas práticas importam: evals e versionamento.
 
