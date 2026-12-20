@@ -44,6 +44,8 @@ Construir um roteamento sofisticado de verdade sem essa camada por baixo é dif�
 
 O roteamento acontece depois que o contexto da pergunta já está montado (RAG, histórico de conversa, instruções de sistema) e antes da chamada ao modelo escolhido. Ele é uma peça a mais na arquitetura de produção, ao lado dos guardrails e da observabilidade vistos em [Agentes em Produção](/labs/ai/agents/16-agentes-em-producao/).
 
+Para ver esses critérios aplicados a uma família de modelos real, com preços e níveis de esforço, leia [Qual Modelo Claude Usar](/labs/ai/llm/16-qual-modelo-claude-usar/).
+
 ## Referências
 
 - [LLM Routing - Orquestrando Modelos de Linguagem Para Eficiência e Escala](https://blog.dsacademy.com.br/llm-routing-orquestrando-modelos-de-linguagem-para-eficiencia-e-escala/) - Data Science Academy, pt-BR

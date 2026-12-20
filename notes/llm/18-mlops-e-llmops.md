@@ -97,7 +97,7 @@ O monitoramento de drift do MLOps clássico foi desenhado para detectar mudança
 
 ### O que o LLMOps não precisa reinventar
 
-Duas peças de infraestrutura que já apareceram neste lab fazem parte do LLMOps sem precisar de nome novo: o [model routing e o LLM Gateway](/labs/ai/llm/15-model-routing/) cuidam de qual modelo responde e de fallback entre provedores, e o [feedback do usuário e o data flywheel](/labs/ai/llm/16-feedback-do-usuario/) fecham o ciclo de melhoria contínua a partir do uso real. LLMOps é a camada que amarra essas peças com o mesmo rigor operacional que o MLOps aplica a um modelo treinado do zero.
+Duas peças de infraestrutura que já apareceram neste lab fazem parte do LLMOps sem precisar de nome novo: o [model routing e o LLM Gateway](/labs/ai/llm/15-model-routing/) cuidam de qual modelo responde e de fallback entre provedores, e o [feedback do usuário e o data flywheel](/labs/ai/llm/17-feedback-do-usuario/) fecham o ciclo de melhoria contínua a partir do uso real. LLMOps é a camada que amarra essas peças com o mesmo rigor operacional que o MLOps aplica a um modelo treinado do zero.
 
 ## Referências
 

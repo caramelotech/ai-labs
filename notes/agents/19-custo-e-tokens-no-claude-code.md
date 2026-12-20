@@ -21,7 +21,7 @@ Daí saem as duas alavancas que aparecem no resto da nota: usar o modelo mais ba
 
 ## Escolher o modelo certo para cada trabalho
 
-A ideia é a mesma do [Model Routing](/labs/ai/llm/15-model-routing/), só que feita por você, na mão: modelo maior para o que exige raciocínio pesado, modelo menor para o resto.
+A ideia é a mesma do [Model Routing](/labs/ai/llm/15-model-routing/), só que feita por você, na mão: modelo maior para o que exige raciocínio pesado, modelo menor para o resto. A comparação completa entre Haiku, Sonnet, Opus e Fable, com preços e um guia por tipo de tarefa, está em [Qual Modelo Claude Usar](/labs/ai/llm/16-qual-modelo-claude-usar/).
 
 ### Sonnet como padrão ⚙️
 
