@@ -93,13 +93,13 @@ A documentação dá uma orientação geral: `low` para trocas rápidas que voc�
 
 Traduzindo isso em tarefas concretas, uma divisão que circula bastante é esta (os exemplos são ilustrativos, não uma tabela oficial):
 
-| Nível    | Exemplos de tarefa                                                                                                   |
-| -------- | -------------------------------------------------------------------------------------------------------------------- |
+| Nível    | Exemplos de tarefa                                                                                                                   |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | `low`    | classificar e-mails e mensagens, tirar dados de nota fiscal e PDF, resumir reunião, traduzir texto, pesquisa em massa com subagentes |
-| `medium` | escrever e-mail, post ou proposta, montar fórmula e planilha, corrigir bug pequeno, automação do dia a dia            |
-| `high`   | criar funcionalidade nova, caçar bug difícil, analisar dados e montar relatório, planejar projeto                     |
-| `xhigh`  | agente trabalhando sozinho por mais de 30 minutos, reorganizar um sistema com muitos arquivos, migrar banco de dados, app do zero |
-| `max`    | problema que nada resolveu, decisão de arquitetura crítica, auditoria de segurança                                    |
+| `medium` | escrever e-mail, post ou proposta, montar fórmula e planilha, corrigir bug pequeno, automação do dia a dia                           |
+| `high`   | criar funcionalidade nova, caçar bug difícil, analisar dados e montar relatório, planejar projeto                                    |
+| `xhigh`  | agente trabalhando sozinho por mais de 30 minutos, reorganizar um sistema com muitos arquivos, migrar banco de dados, app do zero    |
+| `max`    | problema que nada resolveu, decisão de arquitetura crítica, auditoria de segurança                                                   |
 
 Guarde o `max` para o extremo mesmo. A documentação avisa que ele pode ter retorno decrescente e tende a pensar demais (overthinking): você paga muito mais tokens por uma resposta que, em tarefa comum, sai igual no `high`.
 
