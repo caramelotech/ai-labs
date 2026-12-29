@@ -114,10 +114,10 @@ Dois resultados conversam diretamente com o desenho de uma fábrica. O estudo de
 | Stripe | *Minions*, agentes de execução única sobre um fork do Goose | Mais de 1.300 PRs por semana sem código escrito por humanos, todos revisados por humanos | Blog de engenharia da Stripe |
 | Uber | Claude Code, *Minion* (agentes em segundo plano), *Shepherd* (migrações) e *uReview* (revisão) | Mais de 70% dos PRs atribuídos a agentes | Blog da Uber; os nomes Minion e Shepherd vêm de uma palestra relatada pelo The Pragmatic Engineer |
 | Spotify | *Honk*, agente em segundo plano com o Claude Agent SDK num harness próprio | 60% a 90% de tempo economizado em migrações; mais de 650 PRs por mês | Blog da Spotify (tempo) e case da Anthropic (PRs) |
-| EY | Droids, da Factory | Mais de 5.000 engenheiros usando | Comunicado da Factory |
+| EY | Agentes de código avaliados em três plataformas (Factory, Lovable e Replit) | Até 4x a 5x de produtividade nos times que adotaram o modelo por completo, com a ressalva da própria EY de que o ganho não vem só dos agentes | Reportagem da VentureBeat |
 | Nubank | Devin, da Cognition, na migração de um monólito de ETL | Cerca de 100 mil classes migradas; 8x a 12x em horas de engenharia | Case da Cognition |
 
-Só Stripe, Uber e Spotify publicaram números no próprio blog. Os outros vêm do fornecedor da ferramenta, e por isso servem como sinal de escala, não como medição independente. Um ponto aparece em todos: ninguém solta o agente direto em produção. Há sandbox, CI e, no fim, uma pessoa aprovando o PR.
+Só Stripe, Uber e Spotify publicaram números no próprio blog. Os da EY vêm de uma reportagem e os do Nubank, do fornecedor da ferramenta, e por isso servem como sinal de escala, não como medição independente. Um ponto aparece em todos: ninguém solta o agente direto em produção. Há sandbox, CI e, no fim, uma pessoa aprovando o PR.
 
 ## O gargalo mudou de lugar
 
